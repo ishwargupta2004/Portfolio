@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "class": "Bachelors Of Technology",
+    "Branch": "Electronics and communication",
+    "organisation": "Bit-Mesra",
+    "Year": "Sept, 2023 - Present",
+    "location": "Ranchi",
+    "imageSrc": "company/bit-newlogo.png"
+  },
+
+  {
+    "id": 2,
+    "class": "Higher Secondary Education",
+    "percentage": "Marks - 96%",
+    "organisation": "Ajeet Public School",
+    "Year": "Sept, 2020 - 2021",
+    "location": "Tijara",
+    "imageSrc": "company/aps-logo.png"
+  },
+
+  {
+    "id": 3,
+    "class": "Secondary School Education",
+    "percentage": "Marks - 91%",
+    "organisation": "Arihant International School",
+    "Year": "Sept, 2018 - 2019",
+    "location": "Tijara",
+    "imageSrc": "company/ais-logo.jpeg"
+  }
+]
